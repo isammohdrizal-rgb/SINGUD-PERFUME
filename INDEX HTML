@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SINGUD PERFUME - Seni Wangian Eksklusif</title>
+    <!-- Tailwind CSS & Google Fonts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    },
+                    colors: {
+                        luxury: {
+                            light: '#FAF9F6', /* Off-white elegan */
+                            dark: '#1C1917',  /* Charcoal gelap */
+                            gold: '#C5A880',  /* Emas lembut */
+                            goldHover: '#A88D65',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .editable-active {
+            outline: 2px dashed #C5A880;
+            outline-offset: 4px;
+            background-color: #FFFDF9;
+            cursor: text;
+        }
+        .star-active {
+            color: #C5A880 !important;
+        }
+    </style>
+</head>
+<body class="bg-luxury-light text-luxury-dark font-sans antialiased selection:bg-luxury-gold selection:text-white">
+
+    <!-- Top Promo Bar -->
+    <div class="bg-luxury-dark text-white text-center py-2 text-xs tracking-widest uppercase font-light">
+        Penghantaran Percuma Untuk Pembelian RM50 ke Atas
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-luxury-light/90 backdrop-blur-md border-b border-stone-200/50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <!-- Brand Logo & Name -->
+            <a href="#" class="flex items-center gap-3">
+                <img src="https://i.postimg.cc/ZqsptC4q/SINGUD-8.jpg" alt="SINGUD Logo" class="h-12 w-12 rounded-full object-cover border border-luxury-gold/30">
+                <span class="font-serif text-xl tracking-widest font-semibold uppercase text-stone-900">SINGUD</span>
+            </a>
+            
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex items-center gap-8 text-xs tracking-widest uppercase font-medium text-stone-600">
+                <a href="#tentang-kami" class="hover:text-luxury-gold transition-colors">Tentang Kami</a>
+                <a href="#koleksi" class="hover:text-luxury-gold transition-colors">Koleksi</a>
+                <a href="#testimoni" class="hover:text-luxury-gold transition-colors">Maklum Balas</a>
+                <a href="" target="_blank" class="ig-link hover:text-luxury-gold transition-colors">Instagram</a>
+            </nav>
+
+            <!-- Contact Seller Button Header -->
+            <div class="flex items-center gap-4">
+                <a href="" target="_blank" class="wa-link bg-luxury-dark text-white text-xs tracking-widest uppercase py-3 px-6 rounded-none hover:bg-luxury-gold transition-colors font-medium">
+                    Hubungi Penjual
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[70vh] flex items-center justify-center text-center px-6 bg-cover bg-center" style="background-image: linear-gradient(rgba(250, 249, 246, 0.85), rgba(250, 249, 246, 0.85)), url('https://i.postimg.cc/KzQVy747/SINGUD.png');">
+        <div class="max-w-3xl">
+            <span class="text-xs tracking-[0.3em] uppercase text-luxury-gold font-semibold block mb-4">The Art of Sniffing</span>
+            <h1 class="font-serif text-5xl md:text-7xl font-light leading-tight tracking-wide mb-6">
+                Ekspresikan Identiti <br><span class="italic text-luxury-gold">Melalui Wangian</span>
+            </h1>
+            <p class="text-stone-600 text-sm md:text-base max-w-lg mx-auto leading-relaxed mb-8">
+                Wangian minimalis yang diformulasikan khas untuk meninggalkan impak pesona yang mendalam sepanjang hari.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#koleksi" class="inline-block border-b-2 border-luxury-dark hover:border-luxury-gold pb-1 text-xs tracking-widest uppercase font-semibold transition-colors">
+                    Terokai Koleksi Bestseller
+                </a>
+                <span class="hidden sm:inline text-stone-300">|</span>
+                <a href="" target="_blank" class="ig-link inline-block border-b-2 border-stone-400 hover:border-luxury-gold pb-1 text-xs tracking-widest uppercase font-semibold text-stone-500 hover:text-luxury-dark transition-colors">
+                    Lawati Instagram Kami
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Kami Section -->
+    <section id="tentang-kami" class="py-24 border-t border-stone-200/50">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="space-y-6">
+                <span class="text-xs tracking-widest uppercase text-luxury-gold font-semibold">Mengenai Kami</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-light tracking-wide text-stone-900">
+                    Keunikan di Sebalik Nama <br><span class="italic font-normal text-luxury-gold">SINGUD</span>
+                </h2>
+                <div class="text-stone-600 text-sm md:text-base leading-relaxed space-y-4">
+                    <p>
+                        Perkataan <strong>"Singud"</strong> berasal daripada bahasa pribumi Kadazandusun di Sabah, yang membawa maksud <strong>"Hidu"</strong> atau <strong>"Mencium aroma"</strong>.
+                    </p>
+                    <p>
+                        Sesuai dengan nama tersebut, <strong>SINGUD PERFUME</strong> didedikasikan khas untuk meraikan seni deria bau. Kami percaya bahawa wangian yang baik bukan sekadar pelengkap penampilan, malah merupakan sebuah memori, emosi, dan keyakinan diri yang diterjemahkan ke dalam bentuk titisan aroma.
+                    </p>
+                    <p>
+                        Setiap variasi wangian kami diadun dengan penuh teliti bagi mengekalkan keanggunan, kualiti tinggi, dan ketahanan maksimum yang memenuhi cita rasa gaya hidup yang serba moden serta minimalis.
+                    </p>
+                </div>
+            </div>
+            <div class="relative group">
+                <div class="absolute -inset-1 bg-luxury-gold/20 rounded-lg blur-sm group-hover:blur-md transition-all duration-300"></div>
+                <img src="https://i.postimg.cc/KzQVy747/SINGUD.png" alt="Tentang Singud" class="relative rounded-lg shadow-xl w-full object-cover max-h-[450px]">
+            </div>
+        </div>
+    </section>
+
+    <!-- Koleksi Section -->
+    <section id="koleksi" class="py-24 bg-stone-50 border-t border-b border-stone-200/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-xl mx-auto mb-16 space-y-4">
+                <span class="text-xs tracking-widest uppercase text-luxury-gold font-semibold">Pilihan Eksklusif</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-light tracking-wide">KOLEKSI BESTSELLER</h2>
+                <p class="text-stone-500 text-sm">Tiga wangian terlaris kami yang menjadi rebutan ramai kerana keunikan aromanya.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="bg-white border border-stone-200/60 overflow-hidden flex flex-col justify-between group transition-shadow hover:shadow-lg">
+                    <div class="overflow-hidden aspect-[4/5] bg-stone-100 relative">
+                        <span class="absolute top-4 left-4 bg-luxury-dark text-white text-[9px] tracking-widest uppercase px-3 py-1 z-10">Bestseller</span>
+                        <img src="https://i.postimg.cc/43qRvVhp/photo-2026-05-31-09-30-42.jpg" alt="SINGUD VIE NOIR" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 text-center space-y-3">
+                        <h3 class="font-serif text-xl tracking-wide font-light">SINGUD VIE NOIR</h3>
+                        <p class="text-xs text-stone-400 uppercase tracking-widest">Isipadu: 35ML</p>
+                        <p class="font-serif text-lg text-luxury-gold font-semibold">RM 33.00</p>
+                        <a href="" target="_blank" class="wa-link block w-full text-center bg-luxury-dark text-white text-xs tracking-widest uppercase py-3 font-medium hover:bg-luxury-gold transition-colors">
+                            BELI SEKARANG
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-white border border-stone-200/60 overflow-hidden flex flex-col justify-between group transition-shadow hover:shadow-lg">
+                    <div class="overflow-hidden aspect-[4/5] bg-stone-100 relative">
+                        <span class="absolute top-4 left-4 bg-luxury-dark text-white text-[9px] tracking-widest uppercase px-3 py-1 z-10">Bestseller</span>
+                        <img src="https://i.postimg.cc/y8pMBcjb/photo-2026-05-31-09-30-44.jpg" alt="SINGUD SWEET ALYCIA" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 text-center space-y-3">
+                        <h3 class="font-serif text-xl tracking-wide font-light">SINGUD SWEET ALYCIA</h3>
+                        <p class="text-xs text-stone-400 uppercase tracking-widest">Isipadu: 20ML</p>
+                        <p class="font-serif text-lg text-luxury-gold font-semibold">RM 23.00</p>
+                        <a href="" target="_blank" class="wa-link block w-full text-center bg-luxury-dark text-white text-xs tracking-widest uppercase py-3 font-medium hover:bg-luxury-gold transition-colors">
+                            BELI SEKARANG
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="bg-white border border-stone-200/60 overflow-hidden flex flex-col justify-between group transition-shadow hover:shadow-lg">
+                    <div class="overflow-hidden aspect-[4/5] bg-stone-100 relative">
+                        <span class="absolute top-4 left-4 bg-luxury-dark text-white text-[9px] tracking-widest uppercase px-3 py-1 z-10">Bestseller</span>
+                        <img src="https://i.postimg.cc/wMkrrm3J/photo-2026-05-31-09-30-47.jpg" alt="SINGUD COSMIC" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 text-center space-y-3">
+                        <h3 class="font-serif text-xl tracking-wide font-light">SINGUD COSMIC</h3>
+                        <p class="text-xs text-stone-400 uppercase tracking-widest">Isipadu: 10ML</p>
+                        <p class="font-serif text-lg text-luxury-gold font-semibold">RM 10.00</p>
+                        <a href="" target="_blank" class="wa-link block w-full text-center bg-luxury-dark text-white text-xs tracking-widest uppercase py-3 font-medium hover:bg-luxury-gold transition-colors">
+                            BELI SEKARANG
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni / Feedback Section -->
+    <section id="testimoni" class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-xl mx-auto mb-16 space-y-4">
+                <span class="text-xs tracking-widest uppercase text-luxury-gold font-semibold">Maklum Balas</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-light tracking-wide">PENGALAMAN PELANGGAN</h2>
+                <p class="text-stone-500 text-sm">Apa kata mereka yang telah jatuh cinta dengan keunikan aroma Singud.</p>
+            </div>
+
+            <!-- Feedback Grid (3 Ruangan sahaja yang boleh diedit) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <!-- Feedback 1 -->
+                <div class="bg-white p-8 border border-stone-200 rounded-none flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="text-luxury-gold text-sm mb-4">⭐⭐⭐⭐⭐</div>
+                        <p class="font-serif italic text-stone-700 text-lg leading-relaxed" id="fb-text-1">
+                            "Bau Vie Noir sangat eksklusif dan mewah. Ramai rakan sepejabat bertanya tentang wangian saya hari ini. Sangat berbaloi!"
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-stone-100">
+                        <h4 class="font-sans font-semibold text-xs tracking-widest uppercase text-stone-900" id="fb-author-1">Alya Maisarah</h4>
+                        <p class="text-[10px] text-stone-400 mt-1 uppercase tracking-wider">Pelanggan Setia</p>
+                    </div>
+                </div>
+
+                <!-- Feedback 2 -->
+                <div class="bg-white p-8 border border-stone-200 rounded-none flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="text-luxury-gold text-sm mb-4">⭐⭐⭐⭐⭐</div>
+                        <p class="font-serif italic text-stone-700 text-lg leading-relaxed" id="fb-text-2">
+                            "Sweet Alycia adalah kesukaan baharu saya! Bau manis yang tidak memeningkan kepala dan sangat lembut. Sesuai digunakan setiap hari."
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-stone-100">
+                        <h4 class="font-sans font-semibold text-xs tracking-widest uppercase text-stone-900" id="fb-author-2">Faris Daniel</h4>
+                        <p class="text-[10px] text-stone-400 mt-1 uppercase tracking-wider">Pengguna Pertama</p>
+                    </div>
+                </div>
+
+                <!-- Feedback 3 -->
+                <div class="bg-white p-8 border border-stone-200 rounded-none flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="text-luxury-gold text-sm mb-4" id="fb-stars-3">⭐⭐⭐⭐⭐</div>
+                        <p class="font-serif italic text-stone-700 text-lg leading-relaxed" id="fb-text-3">
+                            "Saiz Cosmic yang kecil sangat memudahkan saya membawanya ke mana-mana sahaja. Baunya segar dan tahan lama melangkaui jangkaan!"
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-stone-100">
+                        <h4 class="font-sans font-semibold text-xs tracking-widest uppercase text-stone-900" id="fb-author-3">Dr. Melissa</h4>
+                        <p class="text-[10px] text-stone-400 mt-1 uppercase tracking-wider" id="fb-label-3">Pembeli Sah</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KOTAK CADANGAN & ULASAN PELANGGAN (DITUKAR DARI ADMIN PANEL) -->
+            <div class="max-w-xl mx-auto bg-white p-8 border border-stone-200 flex flex-col gap-5 shadow-sm">
+                <div class="text-center space-y-1">
+                    <span class="text-[10px] tracking-widest uppercase text-luxury-gold font-bold">KONGSI PENGALAMAN ANDA</span>
+                    <h3 class="font-serif text-2xl font-light tracking-wide">KOTAK CADANGAN & ULASAN</h3>
+                    <p class="text-[11px] text-stone-400">Sila tulis maklum balas atau ulasan anda untuk kami paparkan di laman web atau dihantar ke WhatsApp.</p>
+                </div>
+                
+                <!-- Input Nama Pelanggan -->
+                <div class="flex flex-col gap-1 text-left">
+                    <label for="cust-name" class="text-[10px] uppercase tracking-wider text-stone-600 font-semibold">Nama Anda:</label>
+                    <input type="text" id="cust-name" placeholder="Sila masukkan nama anda" class="w-full text-xs p-3 border border-stone-200 rounded-none focus:outline-none focus:border-luxury-gold bg-stone-50/50">
+                </div>
+
+                <!-- Input Rating -->
+                <div class="flex flex-col gap-1 text-left">
+                    <label class="text-[10px] uppercase tracking-wider text-stone-600 font-semibold">Penarafan Bintang (Rating):</label>
+                    <div class="flex gap-2 text-stone-300 text-2xl" id="stars-container">
+                        <span class="star-btn cursor-pointer star-active transition-colors" onclick="setRating(1)">★</span>
+                        <span class="star-btn cursor-pointer star-active transition-colors" onclick="setRating(2)">★</span>
+                        <span class="star-btn cursor-pointer star-active transition-colors" onclick="setRating(3)">★</span>
+                        <span class="star-btn cursor-pointer star-active transition-colors" onclick="setRating(4)">★</span>
+                        <span class="star-btn cursor-pointer star-active transition-colors" onclick="setRating(5)">★</span>
+                    </div>
+                    <input type="hidden" id="cust-rating" value="5">
+                </div>
+
+                <!-- Input Teks Cadangan / Ulasan -->
+                <div class="flex flex-col gap-1 text-left">
+                    <label for="cust-comment" class="text-[10px] uppercase tracking-wider text-stone-600 font-semibold">Ulasan atau Cadangan:</label>
+                    <textarea id="cust-comment" rows="4" placeholder="Tuliskan ulasan jujur atau cadangan penambahbaikan untuk Singud Perfume di sini..." class="w-full text-xs p-3 border border-stone-200 rounded-none focus:outline-none focus:border-luxury-gold bg-stone-50/50 resize-none"></textarea>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
+                    <button onclick="submitToWhatsApp()" class="bg-emerald-700 text-white text-[11px] font-semibold tracking-widest uppercase py-3 hover:bg-emerald-800 transition-colors">
+                        Hantar ke WhatsApp
+                    </button>
+                    <button onclick="publishToWeb()" class="bg-luxury-dark text-white text-[11px] font-semibold tracking-widest uppercase py-3 hover:bg-stone-800 transition-colors">
+                        Terbitkan di Web
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer / CTA Contact Section -->
+    <footer class="bg-luxury-dark text-stone-300 py-16 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+            <!-- Brand Column -->
+            <div class="space-y-4">
+                <div class="flex items-center justify-center md:justify-start gap-3">
+                    <img src="https://i.postimg.cc/ZqsptC4q/SINGUD-8.jpg" alt="SINGUD Logo" class="h-10 w-10 rounded-full object-cover">
+                    <span class="font-serif text-lg tracking-widest font-semibold text-white">SINGUD PERFUME</span>
+                </div>
+                <p class="text-xs text-stone-400 leading-relaxed max-w-xs">
+                    "Singud" bermaksud "Hidu" dalam bahasa Kadazandusun, melambangkan identiti kami yang mementingkan keindahan deria bau anda.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="space-y-4">
+                <h4 class="text-white text-xs tracking-widest uppercase font-semibold">Platform & Menu</h4>
+                <ul class="text-xs space-y-2 text-stone-400">
+                    <li><a href="#tentang-kami" class="hover:text-luxury-gold transition-colors">Tentang Kami</a></li>
+                    <li><a href="#koleksi" class="hover:text-luxury-gold transition-colors">Koleksi Bestseller</a></li>
+                    <li><a href="" target="_blank" class="ig-link hover:text-luxury-gold transition-colors">Instagram Rasmi</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Seller Big CTA -->
+            <div class="space-y-4 flex flex-col items-center md:items-start">
+                <h4 class="text-white text-xs tracking-widest uppercase font-semibold">Hubungi Penjual</h4>
+                <p class="text-xs text-stone-400 leading-relaxed max-w-xs">
+                    Ada sebarang pertanyaan tentang produk atau tempahan tersuai? Hubungi kami sekarang melalui butang di bawah.
+                </p>
+                <a href="" target="_blank" class="wa-link inline-flex items-center gap-2 bg-luxury-gold text-white text-xs tracking-widest uppercase py-3 px-6 hover:bg-luxury-goldHover transition-colors font-medium">
+                    WhatsApp Kami Sekarang
+                </a>
+            </div>
+        </div>
+        
+        <!-- Pintu Masuk Pemilik (Admin Panel Rahsia di Footer) -->
+        <div class="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-stone-800 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p class="text-xs text-stone-500">
+                &copy; 2026 SINGUD PERFUME. Hak Cipta Terpelihara.
+            </p>
+            <!-- Butang kecil/faint untuk membuka panel admin sekiranya mahu mengubah pautan web semula -->
+            <button onclick="toggleAdminPanel()" class="text-[10px] text-stone-600 hover:text-stone-400 tracking-wider uppercase transition-colors">
+                ⚙️ Pengurusan Portal (Pemilik)
+            </button>
+        </div>
+
+        <!-- POPUP MODAL ADMIN PANEL (Tersembunyi secara lalai) -->
+        <div id="admin-modal" class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 hidden p-4">
+            <div class="bg-white text-luxury-dark max-w-md w-full p-8 border border-stone-200 relative shadow-2xl">
+                <button onclick="toggleAdminPanel()" class="absolute top-4 right-4 text-stone-400 hover:text-stone-900 text-lg">&times;</button>
+                
+                <div class="text-center mb-6">
+                    <p class="text-xs text-luxury-gold tracking-widest uppercase font-bold">Menu Pemilik Kedai</p>
+                    <h3 class="font-serif text-2xl font-light">URUS PANEL PORTAL</h3>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- Edit WA Link -->
+                    <div class="flex flex-col gap-1 text-left">
+                        <label for="wa-input" class="text-[10px] uppercase tracking-wider text-stone-500 font-semibold">Pautan WhatsApp (Hubungi):</label>
+                        <input type="text" id="wa-input" class="w-full text-xs p-3 border border-stone-300 rounded-none focus:outline-none focus:border-luxury-gold bg-stone-50">
+                    </div>
+
+                    <!-- Edit IG Link -->
+                    <div class="flex flex-col gap-1 text-left">
+                        <label for="ig-input" class="text-[10px] uppercase tracking-wider text-stone-500 font-semibold">Pautan Instagram:</label>
+                        <input type="text" id="ig-input" class="w-full text-xs p-3 border border-stone-300 rounded-none focus:outline-none focus:border-luxury-gold bg-stone-50">
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3 pt-2">
+                        <button id="edit-btn" onclick="toggleEditMode()" class="bg-luxury-dark text-white text-[11px] font-semibold tracking-widest uppercase py-3 hover:bg-stone-800 transition-colors">
+                            Edit Ulasan (3 Slot)
+                        </button>
+                        <button id="save-btn" onclick="saveAdminSettings()" class="bg-emerald-700 text-white text-[11px] font-semibold tracking-widest uppercase py-3 hover:bg-emerald-800 transition-colors">
+                            Simpan Perubahan
+                        </button>
+                    </div>
+                    <p id="edit-indicator" class="text-[11px] text-amber-600 font-semibold text-center hidden">⚠️ Sila tutup modal ini dan klik terus ulasan di atas untuk mengedit kandungan ulasan secara langsung!</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="" target="_blank" class="wa-link fixed bottom-6 right-6 bg-emerald-600 hover:bg-emerald-500 text-white p-4 rounded-full shadow-lg transition-transform hover:scale-110 z-50 flex items-center justify-center" title="Hubungi Penjual">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.263 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.388 1.974 13.91 1.05 11.997 1.05c-5.44 0-9.866 4.372-9.87 9.802 0 1.772.484 3.507 1.4 5.045l-.995 3.633 3.725-.976zm12.181-7.14c-.329-.163-1.943-.949-2.24-1.056-.299-.108-.517-.162-.734.162-.218.324-.843 1.056-1.033 1.27-.19.216-.381.243-.71.081-.328-.162-1.386-.505-2.64-1.613-.975-.863-1.633-1.93-1.824-2.253-.191-.325-.02-.501.144-.662.148-.145.329-.38.493-.569.164-.189.219-.324.329-.54.109-.217.055-.405-.027-.567-.082-.162-.734-1.743-1.006-2.39-.265-.63-.532-.544-.733-.554l-.625-.01c-.218 0-.571.081-.87.406-.299.324-1.141 1.107-1.141 2.7s1.169 3.136 1.332 3.352c.163.216 2.3 3.475 5.571 4.869.778.332 1.386.53 1.86.68.783.246 1.496.212 2.06.128.629-.094 1.943-.787 2.217-1.547.275-.76.275-1.411.193-1.547-.082-.136-.299-.217-.628-.38z"/>
+        </svg>
+    </a>
+
+    <!-- JavaScript Handling Dynamic Links, Reviews and Star Rating Selector -->
+    <script>
+        // Default Links provided
+        let contactUrl = "https://wa.link/a8ekay"; 
+        let instagramUrl = "https://www.instagram.com/singud_perfume?igsh=MXFqdTI0N2MxM2JzMg==";
+        let selectedStars = 5;
+
+        // Initialize state on page load
+        document.addEventListener("DOMContentLoaded", () => {
+            // 1. Load Custom Links
+            const savedWA = localStorage.getItem("singud_contact_link");
+            if (savedWA) contactUrl = savedWA;
+            
+            const savedIG = localStorage.getItem("singud_ig_link");
+            if (savedIG) instagramUrl = savedIG;
+
+            document.getElementById("wa-input").value = contactUrl;
+            document.getElementById("ig-input").value = instagramUrl;
+            
+            updatePageLinks();
+
+            // 2. Load Feedbacks
+            loadFeedbacks();
+        });
+
+        // Update WhatsApp & Instagram URLs across the site
+        function updatePageLinks() {
+            const waElements = document.querySelectorAll(".wa-link");
+            waElements.forEach(el => {
+                el.href = contactUrl;
+            });
+
+            const igElements = document.querySelectorAll(".ig-link");
+            igElements.forEach(el => {
+                el.href = instagramUrl;
+            });
+        }
+
+        // Star Rating Selection Engine
+        function setRating(ratingValue) {
+            selectedStars = ratingValue;
+            document.getElementById("cust-rating").value = ratingValue;
+            
+            const stars = document.querySelectorAll("#stars-container .star-btn");
+            stars.forEach((star, index) => {
+                if (index < ratingValue) {
+                    star.classList.add("star-active");
+                } else {
+                    star.classList.remove("star-active");
+                }
+            });
+        }
+
+        // Customer Option 1: Send Feedback to Seller via WhatsApp
+        function submitToWhatsApp() {
+            const name = document.getElementById("cust-name").value.trim();
+            const comment = document.getElementById("cust-comment").value.trim();
+            
+            if(!name || !comment) {
+                alert("Sila masukkan nama dan ulasan/cadangan anda terlebih dahulu.");
+                return;
+            }
+            
+            let starsString = "";
+            for(let i=0; i<selectedStars; i++) starsString += "⭐";
+            
+            const textToCopy = `*CADANGAN & ULASAN BARU (SINGUD PERFUME)*\n\nNama Pelanggan: ${name}\nPenarafan: ${starsString}\n\nUlasan:\n"${comment}"`;
+            
+            // Copies the text automatically to user's device clipboard
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                alert("Ulasan anda telah disalin secara automatik! Pelayar web akan membuka sembang WhatsApp sekarang, anda hanya perlu menampal (Paste) ulasan anda di sana.");
+                window.open(contactUrl, "_blank");
+            }).catch(err => {
+                // Clipboard fallback
+                window.open(contactUrl, "_blank");
+            });
+        }
+
+        // Customer Option 2: Publish Directly onto Slot 3 (Web Feedbacks)
+        function publishToWeb() {
+            const name = document.getElementById("cust-name").value.trim();
+            const comment = document.getElementById("cust-comment").value.trim();
+            
+            if(!name || !comment) {
+                alert("Sila masukkan nama dan ulasan/cadangan anda terlebih dahulu.");
+                return;
+            }
+
+            // Generate visual stars
+            let starsString = "";
+            for(let i=0; i<5; i++) {
+                starsString += (i < selectedStars) ? "⭐" : "☆";
+            }
+
+            // Replace Slot 3 (which holds dynamic live review)
+            document.getElementById("fb-stars-3").innerText = starsString;
+            document.getElementById("fb-text-3").innerText = `"${comment}"`;
+            document.getElementById("fb-author-3").innerText = name;
+            document.getElementById("fb-label-3").innerText = "Pengulas Laman Web";
+
+            // Save to LocalStorage immediately
+            saveCurrentFeedbacksToStorage();
+
+            alert("Terima kasih! Ulasan anda telah berjaya dipaparkan secara langsung pada laman web kami.");
+            
+            // Clear inputs
+            document.getElementById("cust-name").value = "";
+            document.getElementById("cust-comment").value = "";
+            setRating(5);
+        }
+
+        // Helper function to serialize current 3-slot feedbacks to LocalStorage
+        function saveCurrentFeedbacksToStorage() {
+            const feedbacks = {
+                fb1: {
+                    text: document.getElementById('fb-text-1').innerText,
+                    author: document.getElementById('fb-author-1').innerText
+                },
+                fb2: {
+                    text: document.getElementById('fb-text-2').innerText,
+                    author: document.getElementById('fb-author-2').innerText
+                },
+                fb3: {
+                    stars: document.getElementById('fb-stars-3').innerText,
+                    text: document.getElementById('fb-text-3').innerText,
+                    author: document.getElementById('fb-author-3').innerText,
+                    label: document.getElementById('fb-label-3').innerText
+                }
+            };
+            localStorage.setItem('singud_feedbacks_data', JSON.stringify(feedbacks));
+        }
+
+        // Load saved feedbacks from LocalStorage
+        function loadFeedbacks() {
+            const saved = localStorage.getItem('singud_feedbacks_data');
+            if (saved) {
+                const data = JSON.parse(saved);
+                if(data.fb1) {
+                    document.getElementById('fb-text-1').innerText = data.fb1.text;
+                    document.getElementById('fb-author-1').innerText = data.fb1.author;
+                }
+                if(data.fb2) {
+                    document.getElementById('fb-text-2').innerText = data.fb2.text;
+                    document.getElementById('fb-author-2').innerText = data.fb2.author;
+                }
+                if(data.fb3) {
+                    if (data.fb3.stars) document.getElementById('fb-stars-3').innerText = data.fb3.stars;
+                    document.getElementById('fb-text-3').innerText = data.fb3.text;
+                    document.getElementById('fb-author-3').innerText = data.fb3.author;
+                    if (data.fb3.label) document.getElementById('fb-label-3').innerText = data.fb3.label;
+                }
+            }
+        }
+
+        /* ---------------- ADMIN CODES ---------------- */
+        
+        // Show/Hide Faint Admin Panel Modal
+        function toggleAdminPanel() {
+            const modal = document.getElementById("admin-modal");
+            modal.classList.toggle("hidden");
+        }
+
+        // Toggle Edit Mode on/off for owners
+        let isEditMode = false;
+        function toggleEditMode() {
+            isEditMode = !isEditMode;
+            
+            const editableElements = [
+                "fb-text-1", "fb-author-1",
+                "fb-text-2", "fb-author-2",
+                "fb-text-3", "fb-author-3"
+            ];
+
+            const indicator = document.getElementById("edit-indicator");
+            const btn = document.getElementById("edit-btn");
+
+            if (isEditMode) {
+                editableElements.forEach(id => {
+                    const el = document.getElementById(id);
+                    el.setAttribute("contenteditable", "true");
+                    el.classList.add("editable-active");
+                });
+                indicator.classList.remove("hidden");
+                btn.textContent = "Tutup Edit Ulasan";
+                btn.classList.replace("bg-luxury-dark", "bg-amber-600");
+            } else {
+                editableElements.forEach(id => {
+                    const el = document.getElementById(id);
+                    el.setAttribute("contenteditable", "false");
+                    el.classList.remove("editable-active");
+                });
+                indicator.classList.add("hidden");
+                btn.textContent = "Edit Ulasan (3 Slot)";
+                btn.classList.replace("bg-amber-600", "bg-luxury-dark");
+            }
+        }
+
+        // Save Admin Settings Changes (Custom Links & Feedback text)
+        function saveAdminSettings() {
+            // Save modified links
+            const inputWA = document.getElementById("wa-input").value.trim();
+            if(inputWA !== "") {
+                contactUrl = inputWA;
+                localStorage.setItem("singud_contact_link", contactUrl);
+            }
+
+            const inputIG = document.getElementById("ig-input").value.trim();
+            if(inputIG !== "") {
+                instagramUrl = inputIG;
+                localStorage.setItem("singud_ig_link", instagramUrl);
+            }
+
+            updatePageLinks();
+
+            // Save modified ulasan texts
+            saveCurrentFeedbacksToStorage();
+
+            // Disable Edit Mode if active
+            if(isEditMode) {
+                toggleEditMode();
+            }
+
+            alert("Semua tetapan baharu dan teks ulasan anda telah selamat disimpan!");
+            toggleAdminPanel(); // close modal
+        }
+    </script>
+</body>
+</html>
